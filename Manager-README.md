@@ -74,7 +74,7 @@ We should have each other's backs and hold one another accountable. We should ex
 
 ## Your Development
 
-You are responsible for your career. It's my job to help with opportunities and challenges to get you out of your comfort zone and grow. Always feel free to discuss your career with me, ask for advice, or share your aspirations. (This doesn't apply to contractors.)
+You are ultimately responsible for your career. It's my job to help provide you with opportunities and challenges to get you out of your comfort zone and grow. Always feel free to discuss your career with me, ask for advice, or share your aspirations. 
 
 # My CliftonStrengths Top 5
 

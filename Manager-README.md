@@ -32,7 +32,7 @@ If you're an employee these meetings are primarily yours - secondarily for me. I
 
 You are important to me. I take these meetings seriously and know that I will do my best to make sure they're not rescheduled. There are going to be rare times though where my schedule just cannot accommodate our normal time. I apologize in advance.
 
-What you tell me in these meetings is held in confidence, but is not confidential. What I mean by this is while I will do my best to always keep feedback and discussions in our meetings anonymous – there may be occasions where I need to share information with others and I need to use specific names. For example I might have to go to HR for something you tell me, and they may ask for specifics. I'll let you know ahead of time if this is ever the case.
+What you tell me in these meetings is held in confidence, but is not confidential. What I mean by this is while I will do my best to always keep feedback and discussions in our meetings anonymous – there may be very rare occasions where I need to share information with others. For example, I might have to go to HR for something you told me and they may ask for specifics. I'll let you know ahead of time if this is ever the case.
 
 ## Performance
 

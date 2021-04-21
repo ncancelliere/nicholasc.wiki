@@ -78,7 +78,7 @@ You are ultimately responsible for your career. It's my job to help provide you 
 
 # My CliftonStrengths Top 5
 
-This concept was introduced to me while I was working at WP Engine. CliftonStrengths is a philosophy of developing your strengths (things you are naturally good at), versus investing a ton of energy trying to get good at things you struggle with. There's some social science behind it and I'd invite you to [explore their website](https://www.gallup.com/cliftonstrengths/en/253790/science-of-cliftonstrengths.aspx) if you're interested. Below are what my top five strengths (the descriptions are paraphrased directly from CliftonStrengths):
+This concept was introduced to me while I was working at WP Engine. CliftonStrengths is a philosophy of developing your strengths (things you are naturally good at), versus investing a ton of energy trying to get good at things you struggle with. There's some social science behind it and I'd invite you to [explore their website](https://www.gallup.com/cliftonstrengths/en/253790/science-of-cliftonstrengths.aspx) if you're interested. Below are my top five strengths (the descriptions are paraphrased directly from CliftonStrengths):
 
 ### Relator
 I am pulled towards people I already know. It doesn't mean I shy away from meeting new people, but I gain more pleasure and strength being around well known individuals and close friends. I value relationships only if they are genuine. I will seek to share and take risks together to prove that the relationship is genuine.

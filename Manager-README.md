@@ -84,7 +84,7 @@ This concept was introduced to me while I was working at WP Engine. CliftonStren
 I am pulled towards people I already know. It doesn't mean I shy away from meeting new people, but I gain more pleasure and strength being around well known individuals and close friends. I value relationships only if they are genuine. I will seek to share and take risks together to prove that the relationship is genuine.
 
 ### Responsibility
-I take psychological ownership for anything I commit to and feel bound to follow it through to completion. If I for some reason cannot deliver I will look for ways to make it up to the other person. Apologizes are not enough. Excuses and rationalizations are not welcomed either. I have to be careful to not overextend myself and be selective with who I help. I sometimes will volunteer to take on more than I should.
+I take psychological ownership for anything I commit to and feel bound to follow it through to completion. If I for some reason cannot deliver I will look for ways to make it up to the other person. Apologies are not enough. Excuses and rationalizations are not welcomed either. I have to be careful to not overextend myself and be selective with who I help. I sometimes will volunteer to take on more than I should.
 
 ### Connectedness
 Things happen for a reason. I don't believe that we are isolated, but that we are all in some way connected. Exploiting others means I'm exploiting myself. I try to be a bridge builder for people with different cultures.

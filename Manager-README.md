@@ -2,7 +2,7 @@
 
 This is my Manager README, a document to introduce you to my management style, philosophy, and expectations. It is intended primarily for individuals who reports to me, although anyone is encouraged to read it. Feel free to provide feedback and/or comment. Please treat it as a reference for how I plan to conduct myself as a manager, and what to expect from me and what I expect from you. Having this documented also helps you hold me accountable and call out things that might be either missing from this document or are but fail I to practice.
 
-I'm very inspired by [this TED video featuring Patty McCord](https://www.youtube.com/watch?v=iBa9EoEbb38) which summarizes a lot of my own values and beliefs on management.
+I'm very inspired by this short [TED video featuring Patty McCord](https://www.youtube.com/watch?v=iBa9EoEbb38) which summarizes a lot of my own values and beliefs on management.
 
 # My Job
 
